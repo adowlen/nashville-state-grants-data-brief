@@ -1,0 +1,411 @@
+{
+ "dataset": "Schedule of State Grant Awards 2015-Present (Schedule_of_State_Grant_Awards__2015_Present_view, ArcGIS FeatureServer layer 0, table Schedule_of_State_Grant_Awards_2015_Present_tbl), Metropolitan Government of Nashville and Davidson County",
+ "snapshot_date": "2026-12-11",
+ "rows": 734,
+ "server_count": 734,
+ "unit": "one row = one grant award line as published in the schedule, with its Fiscal_Year, Program_Title, Contract_Number, Grant_Period, Expenditures_Distributions, Amounts_Passed_Through_to_Subre, Grantor and Department_Name as recorded.",
+ "basis": "Expenditures_Distributions (integer dollars as recorded) is the basis for every expenditure total and share. Amounts_Passed_Through_to_Subre is a string field in the service; it is parsed by stripping commas and dollar signs, blanks are treated as no amount recorded (contributing no parsed dollars), and the parsed total and its share state that basis.",
+ "total_expenditures_dollars": 368216114.0,
+ "expenditures": {
+  "null_or_unparseable": 0,
+  "zero_rows": 153,
+  "negative_rows": 4,
+  "negative_dollars": -155479.0,
+  "median": 80772.5,
+  "mean": 501656.83,
+  "max": 65000000.0,
+  "min": -120658.0
+ },
+ "passthrough": {
+  "raw_field_type": "string",
+  "blank_rows": 2,
+  "parsed_rows": 732,
+  "unparseable_rows": 0,
+  "zero_rows": 717,
+  "negative_rows": 0,
+  "total_parsed_dollars": 2679768.0,
+  "share_of_total_expenditures_pct": 0.73,
+  "rows_with_passthrough_gt_zero": 15,
+  "rows_passthrough_gt_expenditures": 4,
+  "median_parsed": 0.0,
+  "mean_parsed": 3660.89
+ },
+ "by_fiscal_year": {
+  "FY 16": {
+   "rows": 75,
+   "dollars": 15820290.0,
+   "share_pct": 4.3
+  },
+  "FY 17": {
+   "rows": 82,
+   "dollars": 34295877.0,
+   "share_pct": 9.31
+  },
+  "FY 18": {
+   "rows": 93,
+   "dollars": 22577147.0,
+   "share_pct": 6.13
+  },
+  "FY 19": {
+   "rows": 111,
+   "dollars": 46595695.0,
+   "share_pct": 12.65
+  },
+  "FY 20": {
+   "rows": 105,
+   "dollars": 22414576.0,
+   "share_pct": 6.09
+  },
+  "FY 21": {
+   "rows": 101,
+   "dollars": 48680930.0,
+   "share_pct": 13.22
+  },
+  "FY 22": {
+   "rows": 62,
+   "dollars": 41138641.0,
+   "share_pct": 11.17
+  },
+  "FY 23": {
+   "rows": 50,
+   "dollars": 33766025.0,
+   "share_pct": 9.17
+  },
+  "FY 24": {
+   "rows": 55,
+   "dollars": 102926933.0,
+   "share_pct": 27.95
+  }
+ },
+ "grantors": {
+  "distinct": 42,
+  "top10": [
+   {
+    "name": "TENNESSEE DEPARTMENT OF ECONOMIC AND COMMUNITY DEVELOPMENT",
+    "dollars": 75525000.0,
+    "share_pct": 20.51,
+    "rows": 8
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF ECONOMIC AND COMMUNITY DEVELOPMENT:",
+    "dollars": 63373207.0,
+    "share_pct": 17.21,
+    "rows": 31
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF EDUCATION",
+    "dollars": 61304616.0,
+    "share_pct": 16.65,
+    "rows": 41
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF EDUCATION:",
+    "dollars": 54216507.0,
+    "share_pct": 14.72,
+    "rows": 130
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF HEALTH:",
+    "dollars": 32038640.0,
+    "share_pct": 8.7,
+    "rows": 126
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF CORRECTIONS:",
+    "dollars": 14403684.0,
+    "share_pct": 3.91,
+    "rows": 20
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF HEALTH",
+    "dollars": 13075807.0,
+    "share_pct": 3.55,
+    "rows": 23
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF TRANSPORTATION:",
+    "dollars": 6793468.0,
+    "share_pct": 1.84,
+    "rows": 27
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF HUMAN SERVICES",
+    "dollars": 6563452.0,
+    "share_pct": 1.78,
+    "rows": 25
+   },
+   {
+    "name": "TENNESSEE DEPARTMENT OF CORRECTION",
+    "dollars": 6044648.0,
+    "share_pct": 1.64,
+    "rows": 5
+   }
+  ],
+  "top1_share_pct": 20.51,
+  "top3_share_pct": 54.37,
+  "top5_share_pct": 77.8,
+  "top10_share_pct": 90.53
+ },
+ "departments": {
+  "distinct": 71,
+  "top10": [
+   {
+    "name": "INDUSTRIAL DEVELOPMENT BOARD",
+    "dollars": 68775000.0,
+    "share_pct": 18.68,
+    "rows": 5
+   },
+   {
+    "name": "Industrial Development Board",
+    "dollars": 55840918.0,
+    "share_pct": 15.17,
+    "rows": 26
+   },
+   {
+    "name": "Metro Nashville Public Schools",
+    "dollars": 49470887.0,
+    "share_pct": 13.44,
+    "rows": 118
+   },
+   {
+    "name": "METRO NASHVILLE PUBLIC SCHOOL",
+    "dollars": 38772010.0,
+    "share_pct": 10.53,
+    "rows": 25
+   },
+   {
+    "name": "Health",
+    "dollars": 32565918.0,
+    "share_pct": 8.84,
+    "rows": 134
+   },
+   {
+    "name": "Metro Nashville Public School",
+    "dollars": 22416894.0,
+    "share_pct": 6.09,
+    "rows": 15
+   },
+   {
+    "name": "Finance",
+    "dollars": 17559120.0,
+    "share_pct": 4.77,
+    "rows": 15
+   },
+   {
+    "name": "State Trial Courts",
+    "dollars": 14839968.0,
+    "share_pct": 4.03,
+    "rows": 32
+   },
+   {
+    "name": "HEALTH DEPARTMENT",
+    "dollars": 12625145.0,
+    "share_pct": 3.43,
+    "rows": 23
+   },
+   {
+    "name": "State Trail Courts",
+    "dollars": 5797484.0,
+    "share_pct": 1.57,
+    "rows": 11
+   }
+  ],
+  "top1_share_pct": 18.68,
+  "top3_share_pct": 47.28,
+  "top5_share_pct": 66.65,
+  "top10_share_pct": 86.54
+ },
+ "programs": {
+  "distinct": 312,
+  "top10": [
+   {
+    "name": "Oracle America, Inc -  Industrial Development Board",
+    "dollars": 65000000.0,
+    "share_pct": 17.65,
+    "rows": 1
+   },
+   {
+    "name": "AllianceBernstein - Industrial Development Board",
+    "dollars": 20832500.0,
+    "share_pct": 5.66,
+    "rows": 3
+   },
+   {
+    "name": "Summer Learning Camp FY22",
+    "dollars": 18144385.0,
+    "share_pct": 4.93,
+    "rows": 2
+   },
+   {
+    "name": "Pre-K Voluntary Lottery Money Expansion",
+    "dollars": 15553434.0,
+    "share_pct": 4.22,
+    "rows": 6
+   },
+   {
+    "name": "Bridgestone Americas Inc. - Industrial Development Board",
+    "dollars": 15000000.0,
+    "share_pct": 4.07,
+    "rows": 1
+   },
+   {
+    "name": "Voluntary Pre-K",
+    "dollars": 11904381.0,
+    "share_pct": 3.23,
+    "rows": 3
+   },
+   {
+    "name": "Community Corrections Program - State Trial Courts",
+    "dollars": 8592230.0,
+    "share_pct": 2.33,
+    "rows": 10
+   },
+   {
+    "name": "TB Outreach and Control (State Portion)",
+    "dollars": 7610354.0,
+    "share_pct": 2.07,
+    "rows": 11
+   },
+   {
+    "name": "WCP Properties LLC (HCA Health Services) - Industrial Development Board",
+    "dollars": 7500000.0,
+    "share_pct": 2.04,
+    "rows": 1
+   },
+   {
+    "name": "Drug Court - State Trial Courts",
+    "dollars": 5811454.0,
+    "share_pct": 1.58,
+    "rows": 10
+   }
+  ],
+  "top1_share_pct": 17.65,
+  "top3_share_pct": 28.24,
+  "top10_share_pct": 47.78
+ },
+ "contracts_distinct": 300,
+ "grant_periods_distinct": 172,
+ "passthrough_by_top_grantors": [
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF ECONOMIC AND COMMUNITY DEVELOPMENT",
+   "expenditures": 75525000.0,
+   "passthrough_parsed_dollars": 1525000.0,
+   "passthrough_share_pct": 2.02,
+   "rows": 8
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF ECONOMIC AND COMMUNITY DEVELOPMENT:",
+   "expenditures": 63373207.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 31
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF EDUCATION",
+   "expenditures": 61304616.0,
+   "passthrough_parsed_dollars": 487880.0,
+   "passthrough_share_pct": 0.8,
+   "rows": 41
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF EDUCATION:",
+   "expenditures": 54216507.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 130
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF HEALTH:",
+   "expenditures": 32038640.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 126
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF CORRECTIONS:",
+   "expenditures": 14403684.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 20
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF HEALTH",
+   "expenditures": 13075807.0,
+   "passthrough_parsed_dollars": 20867.0,
+   "passthrough_share_pct": 0.16,
+   "rows": 23
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF TRANSPORTATION:",
+   "expenditures": 6793468.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 27
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF HUMAN SERVICES",
+   "expenditures": 6563452.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 25
+  },
+  {
+   "grantor": "TENNESSEE DEPARTMENT OF CORRECTION",
+   "expenditures": 6044648.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 5
+  }
+ ],
+ "human_scale_derived": {
+  "fiscal_years_present": [
+   "FY 16",
+   "FY 17",
+   "FY 18",
+   "FY 19",
+   "FY 20",
+   "FY 21",
+   "FY 22",
+   "FY 23",
+   "FY 24"
+  ],
+  "n_fiscal_years": 9,
+  "total_per_fiscal_year_avg_derived": 40912901.56,
+  "total_per_day_derived": 112090.14,
+  "note": "Derived: total divided by the number of distinct Fiscal_Year values present, and by that count x 365 for per-day."
+ },
+ "federal_comparison_reference": {
+  "federal_total_dollars": 2920004908.0,
+  "federal_passthrough_share_pct": 1.63,
+  "note": "Reference figures from the published 2026-12-10 federal schedule brief (same publisher, companion schedule); comparison shares derived in build."
+ },
+ "federal_comparison_derived": {
+  "state_total_as_pct_of_federal_pct": 12.61,
+  "federal_to_state_ratio": 7.93
+ },
+ "period_groups_derived": {
+  "FY16_FY20_dollars": 141703585.0,
+  "FY16_FY20_share_pct": 38.48,
+  "FY16_FY20_rows": 466,
+  "FY21_FY24_dollars": 226512529.0,
+  "FY21_FY24_share_pct": 61.52,
+  "FY21_FY24_rows": 268
+ },
+ "fy24_ex_largest_line_derived": {
+  "fy24_dollars": 102926933.0,
+  "largest_line_dollars": 65000000.0,
+  "fy24_ex_largest_line_dollars": 37926933.0,
+  "largest_line_share_of_fy24_pct": 63.15,
+  "largest_line_share_of_total_pct": 17.65
+ },
+ "combined_recorded_strings_derived": {
+  "ecd_two_strings_dollars": 138898207.0,
+  "ecd_two_strings_share_pct": 37.72,
+  "idb_two_strings_dollars": 124615918.0,
+  "idb_two_strings_share_pct": 33.84,
+  "education_two_strings_dollars": 115521123.0,
+  "education_two_strings_share_pct": 31.37,
+  "note": "Derived sums of the named recorded strings only; strings are not merged in any ranking."
+ },
+ "passthrough_gt_note": "rows_passthrough_gt_expenditures counts 4 rows where parsed pass-through (0 on all 4) exceeds the row's negative expenditures; no row with a positive parsed pass-through exceeds its own expenditures (verified separately)."
+}

@@ -1,0 +1,18 @@
+{
+ "server_count": 734,
+ "pulled": 734,
+ "source": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/ArcGIS/rest/services/Schedule_of_State_Grant_Awards__2015_Present_view/FeatureServer/0",
+ "fields": [
+  "OBJECTID",
+  "Fiscal_Year",
+  "Program_Title",
+  "Contract_Number",
+  "Grant_Period",
+  "Expenditures_Distributions",
+  "Amounts_Passed_Through_to_Subre",
+  "Grantor",
+  "Department_Code",
+  "Department_Name"
+ ],
+ "snapshot_date": "2026-12-11"
+}

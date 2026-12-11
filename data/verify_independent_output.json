@@ -1,0 +1,21 @@
+{
+ "checks": {
+  "rows_match": true,
+  "total_close": true,
+  "passthrough_total_close": true,
+  "top_grantor_match": true,
+  "top_department_match": true,
+  "median_close": true,
+  "year_sum_close": true,
+  "passthrough_share_close": true
+ },
+ "all_pass": true,
+ "recomputed": {
+  "rows": 734,
+  "total": 368216114.0,
+  "passthrough_total": 2679768.0,
+  "top_grantor": "TENNESSEE DEPARTMENT OF ECONOMIC AND COMMUNITY DEVELOPMENT",
+  "top_department": "INDUSTRIAL DEVELOPMENT BOARD",
+  "median": 80772.5
+ }
+}
